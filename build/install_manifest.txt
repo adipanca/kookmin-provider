@@ -1,0 +1,2 @@
+/opt/openssl-master/lib/ossl-modules/oqsprovider.so
+/opt/openssl-master/include/oqs-provider/oqs_prov.h
